@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'rdw' => [
+    'token' => env('RDW_TOKEN', ''),
+    ],
+
 ];
